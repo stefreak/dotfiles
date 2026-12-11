@@ -17,7 +17,7 @@
 	},
 	"dependencies": {
 		"@anthropic-ai/sandbox-runtime": "^0.0.81",
-		"minimatch": "^11.0.11",
+		"minimatch": "^11.0.12",
 		"typebox": "^1.4.7"
 	},
 	"devDependencies": {
