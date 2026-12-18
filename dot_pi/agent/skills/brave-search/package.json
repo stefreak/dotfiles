@@ -7,7 +7,7 @@
 	"license": "MIT",
 	"dependencies": {
 		"@mozilla/readability": "^0.6.0",
-		"jsdom": "^31.0.1",
+		"jsdom": "^31.3.0",
 		"turndown": "^7.2.5",
 		"turndown-plugin-gfm": "^1.0.2"
 	}
