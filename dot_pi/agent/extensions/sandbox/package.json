@@ -18,7 +18,7 @@
 	"dependencies": {
 		"@anthropic-ai/sandbox-runtime": "^0.0.83",
 		"minimatch": "^11.0.12",
-		"typebox": "^1.4.7"
+		"typebox": "^1.4.9"
 	},
 	"devDependencies": {
 		"@biomejs/biome": "^2.6.10",
